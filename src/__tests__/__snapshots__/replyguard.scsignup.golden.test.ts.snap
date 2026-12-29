@@ -1,0 +1,1361 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, no workspace] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [no deal, westpeak] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "skipped",
+  "pipeline_id": null,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p12 westpeak] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 12,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 salescanyon (pipeline wins)] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p37 westpeak] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 37,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p59 pelicaniq] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 59,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] one time not open 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p63 with existing demo] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 63,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] book_demo_failed + link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] lead own calendar + plain 1`] = `
+{
+  "action": "lead_calendar_handoff",
+  "allow": false,
+  "has_slots": false,
+  "instruction": "Do NOT send this draft. The lead sent their own calendar or asked us to book on it ("calendly.com/lead-co/30min"). Do not book on the lead's calendar and do not send this draft. Create a "Lead Gave Availability - Book ASAP" (Cat 1) task for the human SDR quoting the lead's link and message, so a person takes over.",
+  "intent": "OTHER",
+  "lead_calendar": "calendly.com/lead-co/30min",
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": "Lead Gave Availability - Book ASAP",
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] link x AVAILABILITY 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "AVAILABILITY",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": "I'm free",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] link x OTHER 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] link x PHONE_REQUEST 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "PHONE_REQUEST",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": "call me",
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] link x lead asked for link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] one time not open 1`] = `
+{
+  "action": "offer_real_slots",
+  "allow": false,
+  "has_slots": true,
+  "instruction": "Do NOT send this draft. These times are not open in Calendly: <TIME> PT. Offer only real open slots from "slots" (in the lead's timezone), and book the one the lead picks with book-demo.",
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] plain 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] two open times + SC demo link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": true,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": true,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;
+
+exports[`SC-SU-034 golden master: non-SC-outbound answers identical to master > SC-SU-034 [p66 salescanyon] two open times, no link 1`] = `
+{
+  "action": "send",
+  "allow": true,
+  "has_slots": false,
+  "instruction": null,
+  "intent": "OTHER",
+  "lead_calendar": undefined,
+  "link_sent": false,
+  "owner_check": "ok",
+  "pipeline_id": 66,
+  "reason": null,
+  "required_task_subject": null,
+  "signup_url": undefined,
+}
+`;

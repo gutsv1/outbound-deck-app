@@ -1,0 +1,4 @@
+{
+  "//": "Playwright specs/config here are ES modules (session.mjs, d1.mjs imports). TASK-004-018.",
+  "type": "module"
+}

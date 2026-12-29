@@ -1,0 +1,106 @@
+# Runs on every pull request and on pushes to main. Nothing here deploys.
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # npm ci, not npm install: test the exact tree package-lock.json pins.
+      - run: npm ci
+
+      - run: npm run typecheck
+
+      # The Python helpers: plain Python 3 + pytest, no network.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - run: python3 -m pip install pytest
+
+      - run: npm run test:py
+
+  # The unit suite, split so a run takes minutes.
+  unit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm test -- --shard=${{ matrix.shard }}/4
+
+  # Browser tests. e2e/playwright/run.sh starts everything they need: a
+  # throwaway local D1, stubs on 127.0.0.1 and `wrangler dev` with no real key,
+  # so nothing leaves the runner. No retries: a flaky scenario is fixed.
+  # ubuntu-24.04, not latest: the pinned Playwright has no browser for newer ones.
+  e2e-ui:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npx playwright install --with-deps chromium
+
+      # Default run: MH_GUARD_MODE=shadow, every spec but the guard-mode ones.
+      - run: npm run test:e2e:ui
+        env:
+          CI: "true"
+
+      # The guard-mode specs need their own server start in active mode.
+      - name: Guard in active mode
+        run: npm run test:e2e:ui
+        env:
+          CI: "true"
+          MH_GUARD_MODE: active
+
+      - name: Upload the Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            e2e/playwright/playwright-report/
+            e2e/playwright/test-results/
+          retention-days: 14
+          if-no-files-found: ignore

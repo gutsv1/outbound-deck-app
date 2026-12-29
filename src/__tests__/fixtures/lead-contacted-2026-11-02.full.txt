@@ -1,0 +1,48 @@
+Nov 2: Lead Contacted
+
+_PLQ:_
+Leads Contacted: 5,027
+Replies: 151
+Old Positives: 57
+New Positives: 37
+
+_Westpeak:_
+Leads Contacted: 1,715
+Replies: 185
+Old Positives: 34
+New Positives: 32
+
+_Inlume:_
+Leads Contacted: 2,028
+Replies: 28
+Old Positives: 5
+New Positives: 4
+
+_SC:_
+Leads Contacted: 2,000
+Replies: 169
+Old Positives: 43
+New Positives: n/a
+
+_Bryt:_
+Leads Contacted: 10
+Replies: 68
+Old Positives: 7
+New Positives: 7
+
+_Wayback:_
+Leads Contacted: 1,634
+Replies: 17
+Old Positives: 6
+New Positives: 7
+
+_BigShelf:_
+Leads Contacted: 3
+Replies: 12
+Old Positives: 1
+New Positives: 2
+
+Total Leads Contacted: 12,417
+Total Replies: 630
+Total Old Positives: 153
+Total New Positives: 89 (excl. SC)

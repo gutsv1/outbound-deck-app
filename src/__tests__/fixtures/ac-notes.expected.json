@@ -1,0 +1,712 @@
+{
+ "1042637": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1042653": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1042676": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1042678": {
+  "intent": "AVAILABILITY",
+  "reason": "When can we discuss",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1042727": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1042728": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1042741": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1042764": {
+  "intent": "PHONE_REQUEST",
+  "reason": "your whatsapp",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1042779": {
+  "intent": "PHONE_REQUEST",
+  "reason": "bare number in a short reply",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1042811": {
+  "intent": "AVAILABILITY",
+  "reason": "Next week",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1042940": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 0,
+   "cap": 1
+  },
+  "campaign_lane": null
+ },
+ "1043216": {
+  "intent": "OTHER",
+  "reason": "deferral guard",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1043323": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1043339": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1043416": {
+  "intent": "OTHER",
+  "reason": "negation guard",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1043614": {
+  "intent": "PHONE_REQUEST",
+  "reason": "share your whatsapp number",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1043748": {
+  "intent": "OTHER",
+  "reason": "deferral guard",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1043902": {
+  "intent": "PHONE_REQUEST",
+  "reason": "bare number in a short reply",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1044067": {
+  "intent": "AVAILABILITY",
+  "reason": "I am available",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1044069": {
+  "intent": "PHONE_REQUEST",
+  "reason": "bare number in a short reply",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1044107": {
+  "intent": "PHONE_REQUEST",
+  "reason": "text me",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1044297": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 1
+  },
+  "campaign_lane": null
+ },
+ "1044302": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 0,
+   "cap": 1
+  },
+  "campaign_lane": null
+ },
+ "1044343": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1044607": {
+  "intent": "PHONE_REQUEST",
+  "reason": "contact me by WhatsApp",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "bry"
+ },
+ "1044646": {
+  "intent": "PHONE_REQUEST",
+  "reason": "phone call",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "inlu"
+ },
+ "1044682": {
+  "intent": "PHONE_REQUEST",
+  "reason": "give your phone number",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1044838": {
+  "intent": "PHONE_REQUEST",
+  "reason": "call the office",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "inlu"
+ },
+ "1044970": {
+  "intent": "PHONE_REQUEST",
+  "reason": "Give us a call",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "inlu"
+ },
+ "1045471": {
+  "intent": "AVAILABILITY",
+  "reason": "after 5pm",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1045556": {
+  "intent": "AVAILABILITY",
+  "reason": "Monday?",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1045936": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 0,
+   "reply": 1,
+   "cap": 1
+  },
+  "campaign_lane": null
+ },
+ "1045995": {
+  "intent": "PHONE_REQUEST",
+  "reason": "number is",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "inlu"
+ },
+ "1046200": {
+  "intent": "PHONE_REQUEST",
+  "reason": "Ring me",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1046297": {
+  "intent": "AVAILABILITY",
+  "reason": "anytime from",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1046547": {
+  "intent": "AVAILABILITY",
+  "reason": "on Monday",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1047318": {
+  "intent": "AVAILABILITY",
+  "reason": "What time suits",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047375": {
+  "intent": "AVAILABILITY",
+  "reason": "Monday at",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047380": {
+  "intent": "PHONE_REQUEST",
+  "reason": "I can call you",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1047389": {
+  "intent": "PHONE_REQUEST",
+  "reason": "reach me directly",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047400": {
+  "intent": "AVAILABILITY",
+  "reason": "on Monday",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047484": {
+  "intent": "AVAILABILITY",
+  "reason": "Thursday afternoon",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047491": {
+  "intent": "PHONE_REQUEST",
+  "reason": "call me",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047507": {
+  "intent": "PHONE_REQUEST",
+  "reason": "good contact number to reach you",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "inlu"
+ },
+ "1047560": {
+  "intent": "AVAILABILITY",
+  "reason": "set up a call for next",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047574": {
+  "intent": "AVAILABILITY",
+  "reason": "3:30pm",
+  "tags": {
+   "inbound": 0,
+   "reply": 0,
+   "cap": 1
+  },
+  "campaign_lane": null
+ },
+ "1047622": {
+  "intent": "AVAILABILITY",
+  "reason": "on Monday",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047735": {
+  "intent": "AVAILABILITY",
+  "reason": "Are you free tomorrow",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047873": {
+  "intent": "PHONE_REQUEST",
+  "reason": "you can reach me",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1047958": {
+  "intent": "PHONE_REQUEST",
+  "reason": "bare number in a short reply",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": null
+ },
+ "1047982": {
+  "intent": "AVAILABILITY",
+  "reason": "demo next week",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1047987": {
+  "intent": "PHONE_REQUEST",
+  "reason": "please share your phone number",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1048005": {
+  "intent": "AVAILABILITY",
+  "reason": "schedule meeting on Tuesday",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1048078": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1048106": {
+  "intent": "PHONE_REQUEST",
+  "reason": "this is my number",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1048141": {
+  "intent": "PHONE_REQUEST",
+  "reason": "give me a call",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1048382": {
+  "intent": "PHONE_REQUEST",
+  "reason": "chat on the phone",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "bry"
+ },
+ "1049010": {
+  "intent": "AVAILABILITY",
+  "reason": "what times work",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1049061": {
+  "intent": "AVAILABILITY",
+  "reason": "slots that suit",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1049068": {
+  "intent": "PHONE_REQUEST",
+  "reason": "Give me a ring",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1049101": {
+  "intent": "AVAILABILITY",
+  "reason": "tomorrow",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1049297": {
+  "intent": "AVAILABILITY",
+  "reason": "when would be good",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1049303": {
+  "intent": "PHONE_REQUEST",
+  "reason": "My number is",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "plqi"
+ },
+ "1049319": {
+  "intent": "AVAILABILITY",
+  "reason": "around 5:15 pm",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1049493": {
+  "intent": "OTHER",
+  "reason": null,
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1049985": {
+  "intent": "PHONE_REQUEST",
+  "reason": "contact me on whatsapp",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1050086": {
+  "intent": "AVAILABILITY",
+  "reason": "time that work",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ },
+ "1050096": {
+  "intent": "AVAILABILITY",
+  "reason": "I'm available",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1050111": {
+  "intent": "AVAILABILITY",
+  "reason": "Wednesday or",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1050267": {
+  "intent": "PHONE_REQUEST",
+  "reason": "find us at +1 (555) 555-0138 on WhatsApp",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "saleout"
+ },
+ "1050573": {
+  "intent": "AVAILABILITY",
+  "reason": "next Wednesday",
+  "tags": {
+   "inbound": 1,
+   "reply": 0,
+   "cap": 0
+  },
+  "campaign_lane": "westi"
+ }
+}

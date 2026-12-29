@@ -1,0 +1,75 @@
+name = "outbound-deck"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# The Worker answers on <name>.<your-subdomain>.workers.dev. To use your own
+# domain, uncomment this and set APP_BASE_URL below to match.
+# routes = [
+#   { pattern = "sdr.example.com", custom_domain = true }
+# ]
+
+# Static front end (public/). The Worker runs FIRST on every request so it can
+# check the session and resolve /invite/:token; anything that is not a Worker
+# route is delegated to env.ASSETS.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+# src/index.ts dispatches on the cron string, so each slot runs only its own
+# jobs: every minute the queues, 03:00 UTC the CRM reconcile, every ten minutes
+# the intent audit, :05 and :35 the campaign sync, 14:00 UTC the daily jobs.
+[triggers]
+crons = ["* * * * *", "0 3 * * *", "*/10 * * * *", "5,35 * * * *", "0 14 * * *"]
+
+# database_id comes from `npx wrangler d1 create outbound-deck` (DEPLOY.md).
+# The zeros are enough for local use.
+[[d1_databases]]
+binding = "DB"
+database_name = "outbound-deck"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+# Customizer files and large transcripts.
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "outbound-deck-media"
+
+[vars]
+# Where the app is served. Links in emails and Slack posts, the Google redirect
+# URI (<APP_BASE_URL>/auth/google/callback) and the Calendly webhook use it.
+APP_BASE_URL = "http://localhost:8787"
+# The From address must be on your verified Mailgun domain.
+MAILGUN_FROM = "Outbound Deck <notifications@example.com>"
+# The public half of your Google OAuth 2.0 client.
+GOOGLE_CLIENT_ID = ""
+# Admin invites only go to this email domain. "" = any domain.
+ADMIN_EMAIL_DOMAIN = ""
+# Mailbox health guards. "shadow" only logs what it would do; exactly "active"
+# lets the guards refuse a send. Bench is shadow only.
+MH_GUARD_MODE = "shadow"
+MH_BENCH_MODE = "shadow"
+# Instantly key guard. Exactly "active" deletes API keys whose name looks
+# agent-made (src/keyguard.ts); anything else only logs them.
+KEY_GUARD_MODE = "shadow"
+# Comma list of key names it must leave alone, besides the app's own two.
+KEY_GUARD_KEEP = ""
+# Merging duplicate Pipedrive deals: "on", "shadow" (log only) or "off".
+DUP_MERGE = "shadow"
+# "on" creates a Pipedrive deal for a booked demo that has none, "off" only
+# sends the alert.
+ORPHAN_CREATE_DEALS = "off"
+# Comma list of Instantly workspaces whose replies are paused. "" = none.
+SEND_PAUSED_WORKSPACES = ""
+# AI reply drafts: the JetHatch board the draft cards go on and the agent they
+# are assigned to. "" = no card is created. The feature also has a switch in
+# the app, off by default. Setup: docs/ai-reply-drafts/jethatch-setup.md
+AIDRAFT_BOARD_ID = ""
+AIDRAFT_AGENT_ID = ""
+
+# Secrets are never in this file. DEPLOY.md lists them; .dev.vars.example is
+# the local copy to start from.
+
+[observability]
+enabled = true
+head_sampling_rate = 1

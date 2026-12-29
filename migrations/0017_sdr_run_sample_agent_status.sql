@@ -1,0 +1,13 @@
+-- Fix round 4b (QA F63): the agent's status at sampling time.
+--
+-- With a stale fleet snapshot, POST /api/directives trusts the newest run
+-- sample for an agent (0016 gave it agent_name + session_orchestrator). It
+-- still had no way to tell that the agent had been STOPPED since the snapshot:
+-- the stale snapshot said "running" and the sample said nothing, so a stopped
+-- agent's orchestrator session could receive a directive (the fresh path
+-- blocks it as agent_not_running).
+--
+-- The writers (cron sampler, GET /api/agents refresh) now record the upstream
+-- status verbatim. Nullable: rows written before this migration read as
+-- "unknown", and unknown is never treated as running (fails closed).
+ALTER TABLE sdr_agent_run_samples ADD COLUMN agent_status TEXT;

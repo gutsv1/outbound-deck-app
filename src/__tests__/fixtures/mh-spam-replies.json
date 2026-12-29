@@ -1,0 +1,457 @@
+{
+  "_doc": [
+    "Frozen fixtures for detectSpamReport (spec 5, MH-5; SCORE-U-032..037).",
+    "Each text is a whole reply body as Instantly delivers it; the test runs detectSpamReport(extractReplyBody(text).full).",
+    "incident = the two real reports (spec section 1, redacted); pattern = one phrasing per family F1 folder/box/tab, F2 landed/went/found ... in spam, F3 marked as spam, F4 in (my) spam;",
+    "negation / instruction / non_spam / quoted / noise must never match. noise holds non-English text: the detector is English-only by design.",
+    "Changing an expected value or a phrase is a behaviour change: say why in the commit.",
+    "2026-11-02 (code review B1, II1): phrase = the match only (fixed words + folder-noun tail); 19 expected phrases lost their surrounding reply text.",
+    "2026-11-02 (re-review m1): FX-060..064 negation before the verb of a folder pattern (\"did not land in my spam folder\"); no existing expected value or phrase changed."
+  ],
+  "frozen_at": "2026-11-01",
+  "cases": [
+    {
+      "id": "MH-SPAM-FX-001",
+      "category": "incident",
+      "family": "F2",
+      "text": "found this in my junk folder",
+      "expected": true,
+      "phrase": "found this in my junk folder"
+    },
+    {
+      "id": "MH-SPAM-FX-002",
+      "category": "incident",
+      "family": "F2",
+      "text": "Hi,\n\nfound this in my junk folder - what is this about?\n\nL.",
+      "expected": true,
+      "phrase": "found this in my junk folder"
+    },
+    {
+      "id": "MH-SPAM-FX-003",
+      "category": "incident",
+      "family": "F2",
+      "text": "your email went to spam",
+      "expected": true,
+      "phrase": "your email went to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-004",
+      "category": "incident",
+      "family": "F2",
+      "text": "Hey, just so you know your email went to spam. Not sure we need this right now though.",
+      "expected": true,
+      "phrase": "your email went to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-005",
+      "category": "pattern",
+      "family": "F1",
+      "text": "It was sitting in my SPAM FOLDER all week",
+      "expected": true,
+      "phrase": "in my spam folder"
+    },
+    {
+      "id": "MH-SPAM-FX-006",
+      "category": "pattern",
+      "family": "F1",
+      "text": "Your note was in the junk mail folder",
+      "expected": true,
+      "phrase": "in the junk mail folder"
+    },
+    {
+      "id": "MH-SPAM-FX-007",
+      "category": "pattern",
+      "family": "F1",
+      "text": "Gmail put you in the Promotions tab",
+      "expected": true,
+      "phrase": "promotions tab"
+    },
+    {
+      "id": "MH-SPAM-FX-008",
+      "category": "pattern",
+      "family": "F1",
+      "text": "Yahoo dropped this in the bulk folder",
+      "expected": true,
+      "phrase": "bulk folder"
+    },
+    {
+      "id": "MH-SPAM-FX-009",
+      "category": "pattern",
+      "family": "F1",
+      "text": "Pulled this out of the spambox just now",
+      "expected": true,
+      "phrase": "spambox"
+    },
+    {
+      "id": "MH-SPAM-FX-010",
+      "category": "pattern",
+      "family": "F2",
+      "text": "All your emails land in spam",
+      "expected": true,
+      "phrase": "all your emails land in spam"
+    },
+    {
+      "id": "MH-SPAM-FX-011",
+      "category": "pattern",
+      "family": "F2",
+      "text": "FYI this ended up in my Spam",
+      "expected": true,
+      "phrase": "this ended up in my spam"
+    },
+    {
+      "id": "MH-SPAM-FX-012",
+      "category": "pattern",
+      "family": "F2",
+      "text": "Your messages keep going to junk",
+      "expected": true,
+      "phrase": "going to junk"
+    },
+    {
+      "id": "MH-SPAM-FX-013",
+      "category": "pattern",
+      "family": "F2",
+      "text": "I found your email in the junk",
+      "expected": true,
+      "phrase": "found your email in the junk"
+    },
+    {
+      "id": "MH-SPAM-FX-014",
+      "category": "pattern",
+      "family": "F2",
+      "text": "Your sequence got filtered to spam",
+      "expected": true,
+      "phrase": "your sequence got filtered to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-015",
+      "category": "pattern",
+      "family": "F2",
+      "text": "Thanks, your email went straight to spam",
+      "expected": true,
+      "phrase": "your email went straight to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-016",
+      "category": "pattern",
+      "family": "F3",
+      "text": "I marked it as spam",
+      "expected": true,
+      "phrase": "marked it as spam"
+    },
+    {
+      "id": "MH-SPAM-FX-017",
+      "category": "pattern",
+      "family": "F3",
+      "text": "Outlook keeps flagging you as junk",
+      "expected": true,
+      "phrase": "flagging you as junk"
+    },
+    {
+      "id": "MH-SPAM-FX-018",
+      "category": "pattern",
+      "family": "F3",
+      "text": "Our IT team reported your emails as spam",
+      "expected": true,
+      "phrase": "reported your emails as spam"
+    },
+    {
+      "id": "MH-SPAM-FX-019",
+      "category": "pattern",
+      "family": "F4",
+      "text": "This was in my spam, not interested",
+      "expected": true,
+      "phrase": "in my spam"
+    },
+    {
+      "id": "MH-SPAM-FX-020",
+      "category": "pattern",
+      "family": "F4",
+      "text": "Saw this in spam today",
+      "expected": true,
+      "phrase": "in spam"
+    },
+    {
+      "id": "MH-SPAM-FX-021",
+      "category": "pattern",
+      "family": "F4",
+      "text": "No. Also you are in the junk.",
+      "expected": true,
+      "phrase": "in the junk"
+    },
+    {
+      "id": "MH-SPAM-FX-022",
+      "category": "pattern",
+      "family": "F4",
+      "text": "I have no idea why your email went to spam",
+      "expected": true,
+      "phrase": "your email went to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-023",
+      "category": "pattern",
+      "family": "F2",
+      "text": "I checked my spam folder and found your email",
+      "expected": true,
+      "phrase": "spam folder"
+    },
+    {
+      "id": "MH-SPAM-FX-024",
+      "category": "pattern",
+      "family": "F2",
+      "text": "I’m not interested and your emails go to spam anyway",
+      "expected": true,
+      "phrase": "your emails go to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-025",
+      "category": "negation",
+      "text": "not in spam",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-026",
+      "category": "negation",
+      "text": "It wasn't in spam, I just didn't reply",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-027",
+      "category": "negation",
+      "text": "It was not in my junk folder, I just haven't had time",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-028",
+      "category": "negation",
+      "text": "Your email is not going to spam, I just don't need it",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-029",
+      "category": "negation",
+      "text": "Your emails never landed in spam",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-030",
+      "category": "negation",
+      "text": "Don't worry, it didn’t go to junk",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-031",
+      "category": "negation",
+      "text": "Nothing in my spam folder from you",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-032",
+      "category": "instruction",
+      "text": "Please check your spam folder for my reply",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-033",
+      "category": "instruction",
+      "text": "I sent the contract yesterday, check your junk folder",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-034",
+      "category": "instruction",
+      "text": "Can you look in your spam? I replied twice",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-035",
+      "category": "instruction",
+      "text": "I'll check my spam folder",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-036",
+      "category": "instruction",
+      "text": "Did my email go to the spam?",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-037",
+      "category": "instruction",
+      "text": "My reply probably went to your junk",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-038",
+      "category": "instruction",
+      "text": "My last message may have landed in the spam folder on your side",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-039",
+      "category": "instruction",
+      "text": "If this ends up in spam let me know",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-040",
+      "category": "instruction",
+      "text": "Make sure your emails go to the promotions tab, not the inbox",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-041",
+      "category": "non_spam",
+      "text": "Stop spamming me",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-042",
+      "category": "non_spam",
+      "text": "This is spam. Unsubscribe.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-043",
+      "category": "non_spam",
+      "text": "Your outreach is spammy and annoying",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-044",
+      "category": "non_spam",
+      "text": "Are you going to spam me again?",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-045",
+      "category": "non_spam",
+      "text": "We are interested in spam protection tools",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-046",
+      "category": "non_spam",
+      "text": "Remove me from your list, this is junk",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-047",
+      "category": "non_spam",
+      "text": "I'll mark you as spam if this continues",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-048",
+      "category": "quoted",
+      "text": "Not interested.\n\nOn Mon, Oct 6, 2025 at 9:00 AM Bettina <bettina@growthsalescanyonai.example> wrote:\n> In case this landed in your spam folder, bumping it up.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-049",
+      "category": "quoted",
+      "text": "No thanks\n\n-----Original Message-----\nFrom: Landon Rhodes\nSent: Monday\nSubject: Re: quick question\n\nIf my last note went to your junk folder, apologies.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-050",
+      "category": "quoted",
+      "text": "Sure, Tuesday works.\n\n> Hi Sam, found this in my junk folder - circling back in case my last email went to spam.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-051",
+      "category": "quoted",
+      "family": "F2",
+      "text": "Your email went to spam btw.\n\nOn Tue, Oct 7, 2025 at 10:00 AM Bettina <bettina@growthsalescanyonai.example> wrote:\n> Quick question about your outbound.",
+      "expected": true,
+      "phrase": "your email went to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-052",
+      "category": "noise",
+      "text": "Danke! Ihre E-Mail ist im Spam-Ordner gelandet.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-053",
+      "category": "noise",
+      "text": "Votre e-mail était dans mes courriers indésirables",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-054",
+      "category": "noise",
+      "text": "这封邮件在垃圾邮件里 😀",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-055",
+      "category": "noise",
+      "text": "Gracias, no estoy interesado. شكرا",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-056",
+      "category": "noise",
+      "text": "",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-057",
+      "category": "noise",
+      "text": "in in in in in spammy junkyard bulky promotional",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-058",
+      "category": "pattern",
+      "family": "F2",
+      "text": "Hi <!channel> & <b>team</b>,\nfound this in my junk folder\nQA-BODY-MARKER-7731 do not leak",
+      "expected": true,
+      "phrase": "found this in my junk folder"
+    },
+    {
+      "id": "MH-SPAM-FX-059",
+      "category": "pattern",
+      "family": "F2",
+      "text": "Hi Sam\nyour email went to spam",
+      "expected": true,
+      "phrase": "your email went to spam"
+    },
+    {
+      "id": "MH-SPAM-FX-060",
+      "category": "negation",
+      "family": "F1",
+      "text": "Hi Sam,\nyour email did not land in my spam folder, it came straight to my inbox.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-061",
+      "category": "negation",
+      "family": "F1",
+      "text": "Thanks - it didn't go to my junk folder this time.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-062",
+      "category": "negation",
+      "family": "F1",
+      "text": "Your note was not in my spam folder, I just missed it.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-063",
+      "category": "negation",
+      "family": "F2",
+      "text": "Good news, your last one never went to spam.",
+      "expected": false
+    },
+    {
+      "id": "MH-SPAM-FX-064",
+      "category": "negation",
+      "family": "F1",
+      "text": "it did not end up in my junk folder",
+      "expected": false
+    }
+  ]
+}

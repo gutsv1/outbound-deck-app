@@ -1,0 +1,24 @@
+Nov 2: Lead Contacted
+
+_PelicanIQ:_
+Leads Contacted: 5,027
+Replies: 151
+Old Positives: 57
+New Positives: 37
+
+_Westpeak/CloudPeak:_
+Leads Contacted: 1,715
+Replies: 185
+Old Positives: 34
+New Positives: 32
+
+_Inlume:_
+Leads Contacted: 2,028
+Replies: 28
+Old Positives: 5
+New Positives: 4
+
+Total Leads Contacted: 8,770
+Total Replies: 364
+Total Old Positives: 96
+Total New Positives: 73

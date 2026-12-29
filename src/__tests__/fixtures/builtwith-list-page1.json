@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"NextOffset\": \"oQEwEnH2FJuIzeXOEk2T\", \"Results\": [{\"D\": \"acme-plumbing.example\", \"Country\": \"US\", \"E\": 0, \"S\": 287, \"R\": 1520, \"LD\": 1794355200, \"FD\": 1700000000, \"META\": {\"CompanyName\": \"Acme Plumbing LLC\", \"Emails\": [\"info@acme-plumbing.example\", \"jane@acme-plumbing.example\", \"acme.plumbing@gmail.com\"], \"Social\": [\"https://facebook.example/acme\"], \"Telephones\": [\"+1 555 0100\"], \"Vertical\": \"Business And Industrial\", \"City\": \"Austin\", \"State\": \"TX\"}}, {\"D\": \"brightsmile-dental.example\", \"Country\": \"UK\", \"E\": 2, \"S\": 1983, \"R\": 0, \"LD\": 1794441600, \"FD\": 1690000000, \"META\": {\"CompanyName\": \"Bright Smile Dental\", \"Emails\": [{\"Email\": \"owner@brightsmile-dental.example\", \"Name\": \"Tom Baker\", \"Title\": \"Owner\"}, {\"Email\": \"hello@brightsmile-dental.example\"}], \"Names\": [{\"Name\": \"Ann Lee\", \"Email\": \"ann@brightsmile-dental.example\", \"Title\": \"Practice Manager\"}], \"Vertical\": \"Health And Fitness\", \"Telephones\": []}}, {\"D\": \"nometa-shop.example\", \"Country\": \"CA\", \"E\": 0, \"S\": 287, \"R\": 6317, \"LD\": 1794355200, \"FD\": 1700000000}, {\"D\": \"quiet-cafe.example\", \"Country\": \"\", \"E\": 0, \"S\": 287, \"R\": 0, \"LD\": 1794355200, \"FD\": 1700000000, \"META\": {\"CompanyName\": null, \"Emails\": [], \"Social\": [], \"Vertical\": \"Unknown\", \"Unrecognised\": {\"x\": 1}}}]}"
+      }
+    ]
+  }
+}

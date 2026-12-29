@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"NextOffset\": \"END\", \"Results\": [{\"D\": \"lastpage-books.example\", \"Country\": \"IE\", \"E\": 0, \"S\": 10, \"R\": 0, \"LD\": 1794355200, \"FD\": 1700000000, \"META\": {\"CompanyName\": \"Lastpage Books\", \"Emails\": [\"sales@lastpage-books.example\"], \"Vertical\": \"Books And Literature\"}}]}"
+      }
+    ]
+  }
+}

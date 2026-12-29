@@ -1,0 +1,45 @@
+# Settings for `npm run dev:worker`, which runs the Worker without the local
+# stand-ins. `npm run dev` does not read this file.
+#
+#   cp .dev.vars.example .dev.vars
+#   npm run migrate:local
+#   npm run admin:add -- you@example.com
+#   npm run dev:worker
+#
+# .dev.vars is ignored by git. Every value here can stay blank: a feature
+# without its key says it is not configured and calls nothing. A real key
+# reaches the real account, so use test accounts. DEPLOY.md says what each
+# setting is for.
+
+APP_BASE_URL="http://localhost:8787"
+
+# Google sign-in. Redirect URI: http://localhost:8787/auth/google/callback
+GOOGLE_CLIENT_ID=""
+GOOGLE_CLIENT_SECRET=""
+
+# Invite emails
+MAILGUN_API_KEY=""
+MAILGUN_DOMAIN=""
+
+# Tokens other programs use to post to /api/ingest/*. Make each one with
+# `openssl rand -hex 32` and never use the same value twice.
+OUTBOUND_DECK_INGEST_TOKEN=""
+LEADGEN_INGEST_TOKEN=""
+LEADS_API_INGEST_TOKEN=""
+CALL_STATS_TOKEN=""
+AIDRAFT_INGEST_TOKEN=""
+
+# Pipedrive. This address is the local stand-in (scripts/pipedrive-dev-stub.py).
+PIPEDRIVE_API_TOKEN=""
+PIPEDRIVE_API_BASE="http://127.0.0.1:8799/api/v1"
+
+# Instantly: the first can send, the second only reads. One pair per workspace.
+INSTANTLY_KEY_WESTPEAK=""
+INSTANTLY_READ_KEY_WESTPEAK=""
+
+# Calendly
+CALENDLY_PAT=""
+CALENDLY_WEBHOOK_SIGNING_KEY=""
+
+# Slack
+SLACK_WEBHOOK_URL=""

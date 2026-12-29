@@ -1,0 +1,21 @@
+-- One Google identity binds to at most ONE user row (task 6's open decision;
+-- task 2 deliberately left `google_sub` non-UNIQUE for whoever wrote the
+-- sign-in to settle).
+--
+-- Settled UNIQUE, because the alternative is worse in both directions:
+--   * two rows sharing a sub means one human holds two identities with
+--     independent `role` and `client_id`, and the tenant boundary is per-row
+--     (spec 1.8) -- a member and an admin row for one Google account would let
+--     the same person pick which scope to be in by picking an invite link;
+--   * the callback records `google_sub` on first sign-in and never re-reads it
+--     to authenticate (the verified `email` does that), so a duplicate would
+--     not be noticed until an audit.
+--
+-- PARTIAL, on `google_sub IS NOT NULL`: a user row exists from the moment an
+-- invite is consumed and, more importantly, task 7 may create rows that never
+-- sign in. SQLite treats NULLs as distinct in a plain UNIQUE index already,
+-- but the predicate says so out loud and keeps those rows out of the index.
+--
+-- Additive only. 0001 and 0002 are untouched -- 147 tests depend on them.
+CREATE UNIQUE INDEX IF NOT EXISTS idx_sdr_users_google_sub
+  ON sdr_users (google_sub) WHERE google_sub IS NOT NULL;

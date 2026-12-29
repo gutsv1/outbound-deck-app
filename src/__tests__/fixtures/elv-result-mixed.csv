@@ -1,0 +1,11 @@
+﻿email,ELV Result
+ok1@alpha.example,ok
+"ok2@beta.example",ok
+info@gamma.example,ok_for_all
+sales@delta.example,unknown
+old@epsilon.example,email_disabled
+upper@zeta.example,OK
+weird@eta.example,"ok,maybe"
+dup@theta.example,ok
+dup@theta.example,dead_server
+noise@iota.example,

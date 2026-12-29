@@ -1,0 +1,58 @@
+[
+ {
+  "day": "2026-11-02",
+  "company": "BigShelf",
+  "contacted": 3,
+  "replies": 12,
+  "old_pos": 1,
+  "new_pos": 2
+ },
+ {
+  "day": "2026-11-02",
+  "company": "Bryt",
+  "contacted": 10,
+  "replies": 68,
+  "old_pos": 7,
+  "new_pos": 7
+ },
+ {
+  "day": "2026-11-02",
+  "company": "Inlume",
+  "contacted": 2028,
+  "replies": 28,
+  "old_pos": 5,
+  "new_pos": 4
+ },
+ {
+  "day": "2026-11-02",
+  "company": "PLQ",
+  "contacted": 5027,
+  "replies": 151,
+  "old_pos": 57,
+  "new_pos": 37
+ },
+ {
+  "day": "2026-11-02",
+  "company": "SC",
+  "contacted": 2000,
+  "replies": 169,
+  "old_pos": 43,
+  "new_pos": null
+ },
+ {
+  "day": "2026-11-02",
+  "company": "Wayback",
+  "contacted": 1634,
+  "replies": 17,
+  "old_pos": 6,
+  "new_pos": 7
+ },
+ {
+  "day": "2026-11-02",
+  "company": "Westpeak",
+  "contacted": 1715,
+  "replies": 185,
+  "old_pos": 34,
+  "new_pos": 32
+ }
+]

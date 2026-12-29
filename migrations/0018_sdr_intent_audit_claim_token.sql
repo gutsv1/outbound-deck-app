@@ -1,0 +1,13 @@
+-- Fix round 7a (code review CR-1): the audit claim's owner.
+--
+-- A verification tick claims a pending row by pushing check_after out (the
+-- lease) in a guarded UPDATE. The settle and retry writes were guarded only
+-- on action = 'pending', so a tick that outlived its lease could still
+-- settle or retry a row the next tick had re-claimed -- and POST a second
+-- task beside it. The claim now also stamps a per-tick token here, and the
+-- pre-POST check, SETTLE_SQL and RETRY_SQL all require it.
+--
+-- Nullable, no default, no backfill: a pending row with NULL is simply
+-- unclaimed and the next claim stamps it. Additive only; the Worker that
+-- writes the column must deploy AFTER this migration (see DEPLOY.md).
+ALTER TABLE sdr_intent_audit ADD COLUMN claimed_by TEXT;

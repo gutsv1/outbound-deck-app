@@ -1,0 +1,752 @@
+[
+ {
+  "idx": 0,
+  "company": "Acme 01, Inc.",
+  "website": "https://www.acme01.example/",
+  "email": "owner01@acme01.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 01 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 01, Inc.",
+   "Domain": "acme01.example"
+  }
+ },
+ {
+  "idx": 1,
+  "company": "Acme 02, Inc.",
+  "website": "https://www.acme02.example/",
+  "email": "owner02@acme02.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 02 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 02, Inc.",
+   "Domain": "acme02.example"
+  }
+ },
+ {
+  "idx": 2,
+  "company": "Acme 03, Inc.",
+  "website": "https://www.acme03.example/",
+  "email": "owner03@acme03.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 03 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 03, Inc.",
+   "Domain": "acme03.example"
+  }
+ },
+ {
+  "idx": 3,
+  "company": "Acme 04, Inc.",
+  "website": "https://www.acme04.example/",
+  "email": "owner04@acme04.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 04 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 04, Inc.",
+   "Domain": "acme04.example"
+  }
+ },
+ {
+  "idx": 4,
+  "company": "Acme 05, Inc.",
+  "website": "https://www.acme05.example/",
+  "email": "owner05@acme05.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 05 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 05, Inc.",
+   "Domain": "acme05.example"
+  }
+ },
+ {
+  "idx": 5,
+  "company": "Acme 06, Inc.",
+  "website": "https://www.acme06.example/",
+  "email": "owner06@acme06.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 06 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 06, Inc.",
+   "Domain": "acme06.example"
+  }
+ },
+ {
+  "idx": 6,
+  "company": "Acme 07, Inc.",
+  "website": "https://www.acme07.example/",
+  "email": "owner07@acme07.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 07 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 07, Inc.",
+   "Domain": "acme07.example"
+  }
+ },
+ {
+  "idx": 7,
+  "company": "Acme 08, Inc.",
+  "website": "https://www.acme08.example/",
+  "email": "owner08@acme08.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 08 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 08, Inc.",
+   "Domain": "acme08.example"
+  }
+ },
+ {
+  "idx": 8,
+  "company": "Acme 09, Inc.",
+  "website": "https://www.acme09.example/",
+  "email": "owner09@acme09.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 09 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 09, Inc.",
+   "Domain": "acme09.example"
+  }
+ },
+ {
+  "idx": 9,
+  "company": "Acme 10, Inc.",
+  "website": "https://www.acme10.example/",
+  "email": "owner10@acme10.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 10 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 10, Inc.",
+   "Domain": "acme10.example"
+  }
+ },
+ {
+  "idx": 10,
+  "company": "Acme 11, Inc.",
+  "website": "https://www.acme11.example/",
+  "email": "owner11@acme11.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 11 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 11, Inc.",
+   "Domain": "acme11.example"
+  }
+ },
+ {
+  "idx": 11,
+  "company": "Acme 12, Inc.",
+  "website": "https://www.acme12.example/",
+  "email": "owner12@acme12.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 12 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 12, Inc.",
+   "Domain": "acme12.example"
+  }
+ },
+ {
+  "idx": 12,
+  "company": "Acme 13, Inc.",
+  "website": "https://www.acme13.example/",
+  "email": "owner13@acme13.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 13 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 13, Inc.",
+   "Domain": "acme13.example"
+  }
+ },
+ {
+  "idx": 13,
+  "company": "Acme 14, Inc.",
+  "website": "https://www.acme14.example/",
+  "email": "owner14@acme14.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 14 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 14, Inc.",
+   "Domain": "acme14.example"
+  }
+ },
+ {
+  "idx": 14,
+  "company": "Acme 15, Inc.",
+  "website": "https://www.acme15.example/",
+  "email": "owner15@acme15.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 15 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 15, Inc.",
+   "Domain": "acme15.example"
+  }
+ },
+ {
+  "idx": 15,
+  "company": "Acme 16, Inc.",
+  "website": "https://www.acme16.example/",
+  "email": "owner16@acme16.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 16 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 16, Inc.",
+   "Domain": "acme16.example"
+  }
+ },
+ {
+  "idx": 16,
+  "company": "Acme 17, Inc.",
+  "website": "https://www.acme17.example/",
+  "email": "owner17@acme17.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 17 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 17, Inc.",
+   "Domain": "acme17.example"
+  }
+ },
+ {
+  "idx": 17,
+  "company": "Acme 18, Inc.",
+  "website": "https://www.acme18.example/",
+  "email": "owner18@acme18.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 18 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 18, Inc.",
+   "Domain": "acme18.example"
+  }
+ },
+ {
+  "idx": 18,
+  "company": "Acme 19, Inc.",
+  "website": "https://www.acme19.example/",
+  "email": "owner19@acme19.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 19 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 19, Inc.",
+   "Domain": "acme19.example"
+  }
+ },
+ {
+  "idx": 19,
+  "company": "Acme 20, Inc.",
+  "website": "https://www.acme20.example/",
+  "email": "owner20@acme20.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 20 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 20, Inc.",
+   "Domain": "acme20.example"
+  }
+ },
+ {
+  "idx": 20,
+  "company": "Acme 21, Inc.",
+  "website": "https://www.acme21.example/",
+  "email": "owner21@acme21.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 21 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 21, Inc.",
+   "Domain": "acme21.example"
+  }
+ },
+ {
+  "idx": 21,
+  "company": "Acme 22, Inc.",
+  "website": "https://www.acme22.example/",
+  "email": "owner22@acme22.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 22 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 22, Inc.",
+   "Domain": "acme22.example"
+  }
+ },
+ {
+  "idx": 22,
+  "company": "Acme 23, Inc.",
+  "website": "https://www.acme23.example/",
+  "email": "owner23@acme23.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 23 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 23, Inc.",
+   "Domain": "acme23.example"
+  }
+ },
+ {
+  "idx": 23,
+  "company": "Acme 24, Inc.",
+  "website": "https://www.acme24.example/",
+  "email": "owner24@acme24.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 24 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 24, Inc.",
+   "Domain": "acme24.example"
+  }
+ },
+ {
+  "idx": 24,
+  "company": "Acme 25, Inc.",
+  "website": "https://www.acme25.example/",
+  "email": "owner25@acme25.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 25 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 25, Inc.",
+   "Domain": "acme25.example"
+  }
+ },
+ {
+  "idx": 25,
+  "company": "Acme 26, Inc.",
+  "website": "https://www.acme26.example/",
+  "email": "owner26@acme26.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 26 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 26, Inc.",
+   "Domain": "acme26.example"
+  }
+ },
+ {
+  "idx": 26,
+  "company": "Acme 27, Inc.",
+  "website": "https://www.acme27.example/",
+  "email": "owner27@acme27.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 27 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 27, Inc.",
+   "Domain": "acme27.example"
+  }
+ },
+ {
+  "idx": 27,
+  "company": "Acme 28, Inc.",
+  "website": "https://www.acme28.example/",
+  "email": "owner28@acme28.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 28 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 28, Inc.",
+   "Domain": "acme28.example"
+  }
+ },
+ {
+  "idx": 28,
+  "company": "Acme 29, Inc.",
+  "website": "https://www.acme29.example/",
+  "email": "owner29@acme29.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 29 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 29, Inc.",
+   "Domain": "acme29.example"
+  }
+ },
+ {
+  "idx": 29,
+  "company": "Acme 30, Inc.",
+  "website": "https://www.acme30.example/",
+  "email": "owner30@acme30.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 30 to double their organic leads in 90 days.",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 30, Inc.",
+   "Domain": "acme30.example"
+  }
+ },
+ {
+  "idx": 30,
+  "company": "Acme 31, Inc.",
+  "website": "https://www.acme31.example/",
+  "email": "owner31@acme31.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 31 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 31, Inc.",
+   "Domain": "acme31.example"
+  }
+ },
+ {
+  "idx": 31,
+  "company": "Acme 32, Inc.",
+  "website": "https://www.acme32.example/",
+  "email": "owner32@acme32.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 32 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 32, Inc.",
+   "Domain": "acme32.example"
+  }
+ },
+ {
+  "idx": 32,
+  "company": "Acme 33, Inc.",
+  "website": "https://www.acme33.example/",
+  "email": "owner33@acme33.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 33 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 33, Inc.",
+   "Domain": "acme33.example"
+  }
+ },
+ {
+  "idx": 33,
+  "company": "Acme 34, Inc.",
+  "website": "https://www.acme34.example/",
+  "email": "owner34@acme34.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 34 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 34, Inc.",
+   "Domain": "acme34.example"
+  }
+ },
+ {
+  "idx": 34,
+  "company": "Acme 35, Inc.",
+  "website": "https://www.acme35.example/",
+  "email": "owner35@acme35.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 35 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 35, Inc.",
+   "Domain": "acme35.example"
+  }
+ },
+ {
+  "idx": 35,
+  "company": "Acme 36, Inc.",
+  "website": "https://www.acme36.example/",
+  "email": "owner36@acme36.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 36 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 36, Inc.",
+   "Domain": "acme36.example"
+  }
+ },
+ {
+  "idx": 36,
+  "company": "Acme 37, Inc.",
+  "website": "https://www.acme37.example/",
+  "email": "owner37@acme37.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 37 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 37, Inc.",
+   "Domain": "acme37.example"
+  }
+ },
+ {
+  "idx": 37,
+  "company": "Acme 38, Inc.",
+  "website": "https://www.acme38.example/",
+  "email": "owner38@acme38.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 38 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 38, Inc.",
+   "Domain": "acme38.example"
+  }
+ },
+ {
+  "idx": 38,
+  "company": "Acme 39, Inc.",
+  "website": "https://www.acme39.example/",
+  "email": "owner39@acme39.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 39 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 39, Inc.",
+   "Domain": "acme39.example"
+  }
+ },
+ {
+  "idx": 39,
+  "company": "Acme 40, Inc.",
+  "website": "https://www.acme40.example/",
+  "email": "owner40@acme40.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 40 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 40, Inc.",
+   "Domain": "acme40.example"
+  }
+ },
+ {
+  "idx": 40,
+  "company": "Acme 41, Inc.",
+  "website": "https://www.acme41.example/",
+  "email": "owner41@acme41.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 41 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 41, Inc.",
+   "Domain": "acme41.example"
+  }
+ },
+ {
+  "idx": 41,
+  "company": "Acme 42, Inc.",
+  "website": "https://www.acme42.example/",
+  "email": "owner42@acme42.example",
+  "first_name": "Pat",
+  "services": "SEO audits and PPC management",
+  "examples": "We recently worked with Beta 42 to double their organic leads in 90 days.",
+  "elv_result": "ok_for_all",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 42, Inc.",
+   "Domain": "acme42.example"
+  }
+ },
+ {
+  "idx": 42,
+  "company": "Acme 43, Inc.",
+  "website": "https://www.acme43.example/",
+  "email": "owner43@acme43.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 43, Inc.",
+   "Domain": "acme43.example"
+  }
+ },
+ {
+  "idx": 43,
+  "company": "Acme 44, Inc.",
+  "website": "https://www.acme44.example/",
+  "email": "owner44@acme44.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 44, Inc.",
+   "Domain": "acme44.example"
+  }
+ },
+ {
+  "idx": 44,
+  "company": "Acme 45, Inc.",
+  "website": "https://www.acme45.example/",
+  "email": "owner45@acme45.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 45, Inc.",
+   "Domain": "acme45.example"
+  }
+ },
+ {
+  "idx": 45,
+  "company": "Acme 46, Inc.",
+  "website": "https://www.acme46.example/",
+  "email": "owner46@acme46.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 46, Inc.",
+   "Domain": "acme46.example"
+  }
+ },
+ {
+  "idx": 46,
+  "company": "Acme 47, Inc.",
+  "website": "https://www.acme47.example/",
+  "email": "owner47@acme47.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 47, Inc.",
+   "Domain": "acme47.example"
+  }
+ },
+ {
+  "idx": 47,
+  "company": "Acme 48, Inc.",
+  "website": "https://www.acme48.example/",
+  "email": "owner48@acme48.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 48, Inc.",
+   "Domain": "acme48.example"
+  }
+ },
+ {
+  "idx": 48,
+  "company": "Acme 49, Inc.",
+  "website": "https://www.acme49.example/",
+  "email": "owner49@acme49.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 49, Inc.",
+   "Domain": "acme49.example"
+  }
+ },
+ {
+  "idx": 49,
+  "company": "Acme 50, Inc.",
+  "website": "https://www.acme50.example/",
+  "email": "owner50@acme50.example",
+  "first_name": "Pat",
+  "services": "",
+  "examples": "",
+  "elv_result": "ok",
+  "dnc": false,
+  "raw": {
+   "Company Name": "Acme 50, Inc.",
+   "Domain": "acme50.example"
+  }
+ }
+]

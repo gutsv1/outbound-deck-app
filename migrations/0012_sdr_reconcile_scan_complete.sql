@@ -1,0 +1,15 @@
+-- Hotfix (implementation-plan A10, RECON-U-011b): a page-capped sweep must
+-- never manufacture orphans. An orphan is "a deal the bots reported open that
+-- the owner sweep did not list" -- a claim that is only meaningful when the
+-- sweep listed EVERYTHING. A run that stopped at RECONCILE_MAX_PAGES has not,
+-- so it writes no orphan rows and records `orphans = NULL` (not 0), and the
+-- panel needs to know WHY the number is missing rather than infer it from
+-- last_error. Hence one additive flag on the run row.
+--
+--   1    = the last page answered more_items_in_collection = false
+--   0    = truncated (page cap or a failed page); orphans not computed
+--   NULL = no sweep happened (skipped), or a row from before this migration
+--
+-- Additive only. SQLite has no ADD COLUMN IF NOT EXISTS; wrangler applies each
+-- migration file once, so this cannot double-apply.
+ALTER TABLE sdr_reconcile_runs ADD COLUMN scan_complete INTEGER;

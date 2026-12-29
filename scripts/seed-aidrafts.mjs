@@ -1,0 +1,123 @@
+// Generates the LOCAL "AI reply drafts" fixture for the E2E suite and for a
+// local instance (plan 2.11, GAP-6). Like seed-mailboxes.mjs:
+// it writes gitignored files, never touches a database itself, and is applied
+// with `wrangler d1 execute --local` only.
+//
+//   node scripts/seed-aidrafts.mjs [--out=DIR] [--now=ISO] [--empty] [--on] [--token=SECRET]
+//                                  [--demo [--empty-start | --kb-only]]
+//
+// Writes DIR/seed-aidrafts.sql (default scripts/) and
+// DIR/seed-aidrafts-threads.json, the threads scripts/instantly-dev-stub.py
+// serves (--threads), so the conversation pane and the draft drain read the
+// same messages the seed describes.
+//
+// Default set: seven knowledge base entries (one switched off), ten
+// fictional leads in westpeak / pelicaniq and a draft in every state
+// (ready, drafting, queued, refused, failed, timed out, used, used after
+// editing, none, none on a negative reply). The master switch is OFF, as
+// shipped; --on turns it on. --empty is the first-run state: switch off, no
+// knowledge base, no replies, no drafts.
+//
+// --demo is the richer set the QA video is recorded on (scripts/aidraft-demo.sh,
+// scripts/aidseed/demo-*.mjs): ten knowledge base entries, twelve leads in
+// westpeak / pelicaniq / inlume, the Admin "Jasper Avery" and the Team Member
+// "Riley Chen" with a local session each, and DIR/seed-aidrafts-agent.json,
+// the stub agent's canned answers. --demo --empty-start is the same with an
+// EMPTY knowledge base and the switch OFF (the first-run scene);
+// --demo --kb-only writes only DIR/seed-aidrafts-kb.sql, which puts the ten
+// entries (back) in place and deletes nothing.
+//
+// The SQL deletes ONLY fixture rows: leads on the reserved `.example` TLD,
+// knowledge base entries and log lines written by an `@example.test` user
+// (this seed and the E2E sessions), and it resets the `ai_responder.*`
+// settings. --token must be the instance's AIDRAFT_INGEST_TOKEN (run.sh's
+// fake value by default) so a seeded draft's callback token verifies.
+
+import { mkdirSync, writeFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { draftRow, replyRow } from "./aidseed/build.mjs";
+import { DEMO_AGENT_DRAFTS } from "./aidseed/demo-drafts.mjs";
+import { DEMO_ACTOR, DEMO_KB } from "./aidseed/demo-kb.mjs";
+import { DEMO_CAMPAIGNS, DEMO_LEADS } from "./aidseed/demo-leads.mjs";
+import { demoUsersSql } from "./aidseed/demo-users.mjs";
+import { KB, SEED_ACTOR } from "./aidseed/kb.mjs";
+import { CAMPAIGN, LEADS } from "./aidseed/leads.mjs";
+import { threadFor } from "./aidseed/threads.mjs";
+import { clock, inserts, q } from "./mhseed/util.mjs";
+
+const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split("=").slice(1).join("=");
+const has = (k) => process.argv.includes(`--${k}`);
+const demo = has("demo");
+const outDir = resolve(arg("out") || new URL(".", import.meta.url).pathname);
+const secret = arg("token") || "e2e-aidraft-token";
+const clk = clock(arg("now"));
+const at = clk.now.toISOString();
+const leads = has("empty") ? [] : demo ? DEMO_LEADS : LEADS;
+const KBSET = demo ? DEMO_KB : KB, actor = demo ? DEMO_ACTOR : SEED_ACTOR, campaigns = demo ? DEMO_CAMPAIGNS : CAMPAIGN;
+const kbRows = () => KBSET.map((e) => ({ ...e, created_by: actor, updated_by: actor, created_at: clk.ago(4320), updated_at: clk.ago(1440) }));
+const cols = (rows) => [...new Set(rows.flatMap((r) => Object.keys(r)))];
+
+// --help prints the header above and writes NOTHING: asking what a script does
+// must not create files in the working tree (finding h).
+if (has("help") || has("h")) {
+  console.log(`Usage: node scripts/seed-aidrafts.mjs [options]
+
+  --out=DIR          where to write (default: scripts/)
+  --now=ISO          the clock the fixture is built on
+  --empty            first-run state: switch off, no knowledge base, no replies
+  --on               turn the master switch on
+  --token=SECRET     the instance's AIDRAFT_INGEST_TOKEN (default: e2e-aidraft-token)
+  --demo             the richer set the QA video is recorded on
+  --empty-start      --demo with an empty knowledge base and the switch off
+  --kb-only          write only seed-aidrafts-kb.sql (the ten demo entries)
+  --help             this text; writes nothing
+
+Writes seed-aidrafts.sql and seed-aidrafts-threads.json (plus, for --demo,
+seed-aidrafts-agent.json). LOCAL ONLY: apply with wrangler d1 execute --local.`);
+  process.exit(0);
+}
+mkdirSync(outDir, { recursive: true });
+
+// --kb-only: nothing is deleted or reset; the entries are put (back) in place.
+if (has("kb-only")) {
+  const kb = kbRows();
+  writeFileSync(resolve(outDir, "seed-aidrafts-kb.sql"),
+    inserts("sdr_ai_kb", cols(kb), kb).map((s) => s.replace("INSERT INTO", "INSERT OR REPLACE INTO")).join("\n") + "\n");
+  console.log(`seed-aidrafts: ${kb.length} knowledge base entries only -> ${outDir}`);
+  process.exit(0);
+}
+
+const sql = [
+  "-- Generated by scripts/seed-aidrafts.mjs. LOCAL ONLY: never apply to a real database.",
+  "DELETE FROM sdr_ai_drafts WHERE lead_email LIKE '%.example';",
+  "DELETE FROM sdr_reply_deadlines WHERE lead_email LIKE '%.example';",
+  "DELETE FROM sdr_ai_kb WHERE created_by LIKE '%@example.test';",
+  "DELETE FROM sdr_ai_config_log WHERE actor_email LIKE '%@example.test';",
+  "DELETE FROM sdr_settings_log WHERE key LIKE 'ai_responder.%' AND changed_by LIKE '%@example.test';",
+  "DELETE FROM sdr_cold_campaigns WHERE campaign_id LIKE 'a1d5eed0-%';",
+  "DELETE FROM sdr_settings WHERE key LIKE 'ai_responder.%';",
+  `INSERT INTO sdr_settings (key, value, updated_by, updated_at) VALUES ('ai_responder.enabled', ${
+    has("on") && !has("empty") && !has("empty-start") ? `'on', ${q(actor)}` : "'off', NULL"}, ${q(at)});`,
+];
+
+if (leads.length) {
+  const kb = has("empty-start") ? [] : kbRows();
+  const camps = Object.entries(campaigns).map(([workspace, c]) => ({
+    campaign_id: c.id, workspace, name: c.name, family: "NEW", brand: c.name.split(" ")[0], kind: "Generic", status: 1, fetched_at: at }));
+  const replies = leads.map((l, i) => replyRow(l, i, clk));
+  const drafts = leads.map((l, i) => draftRow(l, i, clk, secret)).filter(Boolean);
+  // "trigger" is an SQL keyword: quoted in the column list, as in migration 0061.
+  const draftCols = cols(drafts);
+  sql.push(...(kb.length ? inserts("sdr_ai_kb", cols(kb), kb) : []), ...inserts("sdr_cold_campaigns", cols(camps), camps),
+    ...inserts("sdr_reply_deadlines", cols(replies), replies),
+    ...inserts("sdr_ai_drafts", draftCols, drafts).map((s) => s.replace("attempt, trigger,", 'attempt, "trigger",')));
+}
+
+if (demo) {
+  sql.push(...demoUsersSql(clk.now));
+  writeFileSync(resolve(outDir, "seed-aidrafts-agent.json"), JSON.stringify(DEMO_AGENT_DRAFTS, null, 1) + "\n");
+}
+writeFileSync(resolve(outDir, "seed-aidrafts.sql"), sql.join("\n") + "\n");
+writeFileSync(resolve(outDir, "seed-aidrafts-threads.json"),
+  JSON.stringify(Object.fromEntries(leads.map((l, i) => [l.lead, threadFor(l, i, clk)])), null, 1) + "\n");
+console.log(`seed-aidrafts: ${leads.length} leads, ${leads.length && !has("empty-start") ? KBSET.length : 0} knowledge base entries -> ${outDir}`);
